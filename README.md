@@ -17,6 +17,7 @@ This repository tracks my daily technical reports and hands-on Python practice n
 | **[15-12-2026](./15-12-2026)** | Day 02 | Conditional Statements, Loops, Functions, Comprehensions | `Report.md`, `Practice file.ipynb`, `Problem with Solutions.ipynb` |
 | **[16-12-2026](./16-12-2026)** | Day 03 | File Handling, Exception Handling, Modules & Libraries, OOP (Classes to Magic Methods), Iterators, Generators, Closures, Decorators | `Report.md`, `Problem with Solutions.ipynb` |
 | **[17-12-2026](./17-12-2026)** | Day 04 | Version Control, Git & GitHub Workflow, Branching, Pull Requests, Issues, Merge Conflicts | `Report.md` *(practice repo: [git-practice](https://github.com/vignesh-242/git-practice))* |
+| **[21-12-2026](./21-12-2026)** | Day 05 | NumPy Fundamentals, Virtual Environments (`venv`), 1D/2D/3D Arrays, Indexing, Broadcasting, Scaling, Missing Values, Linear Algebra | `Report.md`, `NumPy_Practice_File.ipynb`, `student_numpy_dataset.csv`, `.gitignore` |
 
 ---
 
@@ -37,4 +38,9 @@ Internship-reports/
 │   └── Report.md
 ├── 17-12-2026/
 │   └── Report.md
+├── 21-12-2026/
+│   ├── .gitignore
+│   ├── NumPy_Practice_File.ipynb
+│   ├── Report.md
+│   └── student_numpy_dataset.csv
 └── README.md
