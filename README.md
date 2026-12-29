@@ -18,6 +18,7 @@ This repository tracks my daily technical reports and hands-on Python practice n
 | **[16-12-2026](./16-12-2026)** | Day 03 | File Handling, Exception Handling, Modules & Libraries, OOP (Classes to Magic Methods), Iterators, Generators, Closures, Decorators | `Report.md`, `Problem with Solutions.ipynb` |
 | **[17-12-2026](./17-12-2026)** | Day 04 | Version Control, Git & GitHub Workflow, Branching, Pull Requests, Issues, Merge Conflicts | `Report.md` *(practice repo: [git-practice](https://github.com/vignesh-242/git-practice))* |
 | **[21-12-2026 to 23-12-2026](./21-12-2026%20to%2023-12-2026)** | Days 05–07 | NumPy & Virtual Environments (`venv`), 1D/2D/3D Arrays, Array Creation, Indexing & Boolean Filtering, View vs Copy & Duplicates, Reshaping & Stacking, Vectorized Math & `axis`, Broadcasting & ML Scaling, Sorting & Searching | `.gitignore`, `Report_21_12_2026.md`, `Practice_File_21-12-2026.ipynb`, `Report_22_12_2026.md`, `Practice_File_22-12-2026.ipynb`, `Report_23_12_2026.md`, `Practice_File_23-12-2026.ipynb` |
+| **[28-12-2026](./28-12-2026)** | Day 08 | NumPy Linear Algebra — Dot Product & Matrix Multiplication, Transpose & Trace, Determinant, Inverse & Pseudoinverse, Special Matrices, Matrix Rank, Norms, Linear Equations, Eigenvalues & Eigenvectors, SVD | `Report.md`, `Practice_File_28-12-2026.ipynb` |
 
 ---
 
@@ -46,4 +47,7 @@ Internship-reports/
 │   ├── Report_21_12_2026.md
 │   ├── Report_22_12_2026.md
 │   └── Report_23_12_2026.md
+├── 28-12-2026/
+│   ├── Practice_File_28-12-2026.ipynb
+│   └── Report.md
 └── README.md
