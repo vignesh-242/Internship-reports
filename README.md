@@ -11,7 +11,7 @@ This repository tracks my daily technical reports and hands-on Python practice n
 
 ## Daily Progress Log
 
-| Date | Day | Topics Covered | Files Included |
+| Date / Section | Day | Topics Covered | Files Included |
 | :--- | :--- | :--- | :--- |
 | **[14-12-2026](./14-12-2026)** | Day 01 | Variables & Data Types, Operators, Strings, Lists, Tuples & Sets, Dictionaries | `Report.md`, `Practice file.ipynb`, `Problem with solutions.ipynb` |
 | **[15-12-2026](./15-12-2026)** | Day 02 | Conditional Statements, Loops, Functions, Comprehensions | `Report.md`, `Practice file.ipynb`, `Problem with Solutions.ipynb` |
@@ -19,6 +19,7 @@ This repository tracks my daily technical reports and hands-on Python practice n
 | **[17-12-2026](./17-12-2026)** | Day 04 | Version Control, Git & GitHub Workflow, Branching, Pull Requests, Issues, Merge Conflicts | `Report.md` *(practice repo: [git-practice](https://github.com/vignesh-242/git-practice))* |
 | **[21-12-2026 to 23-12-2026](./21-12-2026%20to%2023-12-2026)** | Days 05–07 | NumPy & Virtual Environments (`venv`), 1D/2D/3D Arrays, Array Creation, Indexing & Boolean Filtering, View vs Copy & Duplicates, Reshaping & Stacking, Vectorized Math & `axis`, Broadcasting & ML Scaling, Sorting & Searching | `.gitignore`, `Report_21_12_2026.md`, `Practice_File_21-12-2026.ipynb`, `Report_22_12_2026.md`, `Practice_File_22-12-2026.ipynb`, `Report_23_12_2026.md`, `Practice_File_23-12-2026.ipynb` |
 | **[28-12-2026](./28-12-2026)** | Day 08 | NumPy Linear Algebra — Dot Product & Matrix Multiplication, Transpose & Trace, Determinant, Inverse & Pseudoinverse, Special Matrices, Matrix Rank, Norms, Linear Equations, Eigenvalues & Eigenvectors, SVD | `Report.md`, `Practice_File_28-12-2026.ipynb` |
+| **[Overall Numpy Practice file](./Overall%20Numpy%20Practice%20file)** | Complete Ref | Complete NumPy function-by-function practice (Array Creation, Statistics, Aggregation, Linear Algebra, Indexing & Slicing, Random, Shape Manipulation, NumPy Inspection Equivalents — 165 solved problems) | `Overall_NumPy_Practice.ipynb`, `Python for Data Science.jpg` |
 
 ---
 
@@ -50,4 +51,7 @@ Internship-reports/
 ├── 28-12-2026/
 │   ├── Practice_File_28-12-2026.ipynb
 │   └── Report.md
+├── Overall Numpy Practice file/
+│   ├── Overall_NumPy_Practice.ipynb
+│   └── Python for Data Science.jpg
 └── README.md
